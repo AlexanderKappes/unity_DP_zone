@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b872ba2b300e4f14f95dcbc8c6e3cae7
+timeCreated: 1490441639
+licenseType: Free
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences:
+  - ZonaDZ: {fileID: 1028109387165586, guid: 3bfcdb53caf4e5e4e85f26f1f6ebc5c0, type: 2}
+  - KZ: {fileID: 1159776689665382, guid: 0ad8330c842407641ae9bad63ca30e71, type: 2}
+  - ZonaDZ2: {fileID: 1920754286368672, guid: b21505c269aaebe40b6ac15318daae50, type: 2}
+  - ZonaDZ3: {fileID: 1432614520388664, guid: 0f38620d1f8e84646bac25ea032b9678, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

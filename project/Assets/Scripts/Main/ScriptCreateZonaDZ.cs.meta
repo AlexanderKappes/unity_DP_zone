@@ -1,0 +1,39 @@
+fileFormatVersion: 2
+guid: 76356d4ed5c5ad04fad7399294cfd56f
+timeCreated: 1495808186
+licenseType: Free
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences:
+  - ZonaDZ: {fileID: 1028109387165586, guid: 3bfcdb53caf4e5e4e85f26f1f6ebc5c0, type: 2}
+  - ZonaDZ2: {fileID: 1028109387165586, guid: b616753199a25734c9e665e14aeca160, type: 2}
+  - ZonaDZ3: {fileID: 1028109387165586, guid: b86db1801a95a2046b583ed81e8e2cfa, type: 2}
+  - Joint1: {fileID: 1164140261175294, guid: 356a67d3d348af34d85665264681cb29, type: 2}
+  - Joint2: {fileID: 1164140261175294, guid: da00bcbe1508fc5439a79aa3c3d000ab, type: 2}
+  - Joint3: {fileID: 1164140261175294, guid: 440ce2e73212cb64fa4dc19c72ef8672, type: 2}
+  - JointEllipse1: {fileID: 1629974762594138, guid: 2ccb2939d1d35284bb178e5c6d0482f9,
+      type: 2}
+  - JointEllipse2: {fileID: 1629974762594138, guid: d93ac5d706150694c90e82667b10ea32,
+      type: 2}
+  - JointEllipse3: {fileID: 1629974762594138, guid: 296728824b6efbe44a91c64381d897f8,
+      type: 2}
+  - Line11: {fileID: 1610072540299098, guid: cbcad5f5a1dc2a347a392d61408f076f, type: 2}
+  - Line12: {fileID: 1610072540299098, guid: 2cbf89256b91dfb4798a2dd5b34300f2, type: 2}
+  - Line13: {fileID: 1610072540299098, guid: 47b9ec4e182e29845b3ee9ced19a29ab, type: 2}
+  - Line21: {fileID: 1610072540299098, guid: 72337d4a8096ead46ac5c962e85e57f4, type: 2}
+  - Line22: {fileID: 1610072540299098, guid: 15b98d93915ae8f458ff2ecfb0a1f9d1, type: 2}
+  - Line23: {fileID: 1610072540299098, guid: b3e2487230329a244b1751f868d552ef, type: 2}
+  - Line31: {fileID: 1610072540299098, guid: 14cb81a1e7fda3846856d7656b1dd558, type: 2}
+  - Line32: {fileID: 1610072540299098, guid: 7e81c1657e05e534ba8fa700763b4ef3, type: 2}
+  - Line33: {fileID: 1610072540299098, guid: f03119bfae3ecae47ba58b592123cfc3, type: 2}
+  - LineEllipse1: {fileID: 1629974762594138, guid: 2ccb2939d1d35284bb178e5c6d0482f9,
+      type: 2}
+  - LineEllipse2: {fileID: 1629974762594138, guid: d93ac5d706150694c90e82667b10ea32,
+      type: 2}
+  - LineEllipse3: {fileID: 1629974762594138, guid: 296728824b6efbe44a91c64381d897f8,
+      type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 5a05d2bfdc6e55a48bf142a043438d45
+timeCreated: 1490437274
+licenseType: Free
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences:
+  - IF33: {fileID: 114562234742961996, guid: a1cc2c9382e670346aa5563826dd3be0, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

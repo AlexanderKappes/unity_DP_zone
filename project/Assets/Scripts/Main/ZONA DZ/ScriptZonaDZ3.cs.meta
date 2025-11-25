@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: b221a1c2a444cb545b176a5d1ffa0115
+timeCreated: 1490441008
+licenseType: Free
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences:
+  - dz3: {fileID: 114233132480320184, guid: 0f38620d1f8e84646bac25ea032b9678, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
